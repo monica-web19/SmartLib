@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartLib — Your Library. Smarter. Simpler.</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('smartlib_theme') || 'emerald';
+          var mode = localStorage.getItem('smartlib_mode') || 'light';
+          if (['emerald', 'navy', 'burgundy'].indexOf(theme) === -1) theme = 'emerald';
+          if (['light', 'dark'].indexOf(mode) === -1) mode = 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.setAttribute('data-mode', mode);
+          if (mode === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

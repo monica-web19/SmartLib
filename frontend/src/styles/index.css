@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+
+/* ==========================================================================
+   THEME 1: EMERALD & IVORY (Default)
+   ========================================================================== */
+:root,
+[data-theme="emerald"][data-mode="light"] {
+  --color-primary: #059669;
+  --color-primary-hover: #047857;
+  --color-primary-foreground: #ffffff;
+  --color-sidebar: #062c21;
+  --color-sidebar-hover: #0b3b2d;
+  --color-sidebar-border: #134e3a;
+  --color-sidebar-text: #ecfdf5;
+  --color-sidebar-accent: #6ee7b7;
+  --color-background: #faf8f5;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f5f2ec;
+  --color-text-primary: #1c1917;
+  --color-text-secondary: #57534e;
+  --color-border: #e5e0d8;
+  --color-accent: #d1fae5;
+  --color-accent-text: #065f46;
+  --color-success: #059669;
+  --color-success-bg: #ecfdf5;
+  --color-success-text: #065f46;
+  --color-warning: #d97706;
+  --color-warning-bg: #fffbeb;
+  --color-warning-text: #92400e;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fef2f2;
+  --color-danger-text: #991b1b;
+  color-scheme: light;
+}
+
+[data-theme="emerald"][data-mode="dark"] {
+  --color-primary: #10b981;
+  --color-primary-hover: #34d399;
+  --color-primary-foreground: #022c22;
+  --color-sidebar: #031912;
+  --color-sidebar-hover: #08291e;
+  --color-sidebar-border: #134232;
+  --color-sidebar-text: #ecfdf5;
+  --color-sidebar-accent: #34d399;
+  --color-background: #071410;
+  --color-surface: #0d211b;
+  --color-surface-secondary: #132c24;
+  --color-text-primary: #f5f5f0;
+  --color-text-secondary: #a7bcb4;
+  --color-border: #1f4035;
+  --color-accent: #064e3b;
+  --color-accent-text: #6ee7b7;
+  --color-success: #34d399;
+  --color-success-bg: rgba(16, 185, 129, 0.16);
+  --color-success-text: #6ee7b7;
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(245, 158, 11, 0.16);
+  --color-warning-text: #fcd34d;
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(239, 68, 68, 0.16);
+  --color-danger-text: #fca5a5;
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   THEME 2: MIDNIGHT NAVY
+   ========================================================================== */
+[data-theme="navy"][data-mode="light"] {
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-primary-foreground: #ffffff;
+  --color-sidebar: #0f172a;
+  --color-sidebar-hover: #1e293b;
+  --color-sidebar-border: #334155;
+  --color-sidebar-text: #f1f5f9;
+  --color-sidebar-accent: #60a5fa;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f1f5f9;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-border: #cbd5e1;
+  --color-accent: #dbeafe;
+  --color-accent-text: #1e3a8a;
+  --color-success: #059669;
+  --color-success-bg: #ecfdf5;
+  --color-success-text: #065f46;
+  --color-warning: #d97706;
+  --color-warning-bg: #fffbeb;
+  --color-warning-text: #92400e;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fef2f2;
+  --color-danger-text: #991b1b;
+  color-scheme: light;
+}
+
+[data-theme="navy"][data-mode="dark"] {
+  --color-primary: #3b82f6;
+  --color-primary-hover: #60a5fa;
+  --color-primary-foreground: #081226;
+  --color-sidebar: #060c1a;
+  --color-sidebar-hover: #111c33;
+  --color-sidebar-border: #1e2f4f;
+  --color-sidebar-text: #f8fafc;
+  --color-sidebar-accent: #60a5fa;
+  --color-background: #081020;
+  --color-surface: #111c33;
+  --color-surface-secondary: #172542;
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-border: #253556;
+  --color-accent: #1e3a8a;
+  --color-accent-text: #93c5fd;
+  --color-success: #34d399;
+  --color-success-bg: rgba(16, 185, 129, 0.16);
+  --color-success-text: #6ee7b7;
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(245, 158, 11, 0.16);
+  --color-warning-text: #fcd34d;
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(239, 68, 68, 0.16);
+  --color-danger-text: #fca5a5;
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   THEME 3: BURGUNDY & CHAMPAGNE
+   ========================================================================== */
+[data-theme="burgundy"][data-mode="light"] {
+  --color-primary: #881337;
+  --color-primary-hover: #6b0f2b;
+  --color-primary-foreground: #ffffff;
+  --color-sidebar: #3b0a18;
+  --color-sidebar-hover: #521123;
+  --color-sidebar-border: #6e1b33;
+  --color-sidebar-text: #fdf6ee;
+  --color-sidebar-accent: #e7c98f;
+  --color-background: #f7f1e8;
+  --color-surface: #fdfaf5;
+  --color-surface-secondary: #efe7da;
+  --color-text-primary: #231719;
+  --color-text-secondary: #665357;
+  --color-border: #dfd3c3;
+  --color-accent: #f3e5c8;
+  --color-accent-text: #6b0f2b;
+  --color-success: #15803d;
+  --color-success-bg: #ecfdf5;
+  --color-success-text: #166534;
+  --color-warning: #b45309;
+  --color-warning-bg: #fffbeb;
+  --color-warning-text: #92400e;
+  --color-danger: #be123c;
+  --color-danger-bg: #fff1f2;
+  --color-danger-text: #9f1239;
+  color-scheme: light;
+}
+
+[data-theme="burgundy"][data-mode="dark"] {
+  --color-primary: #d4a359;
+  --color-primary-hover: #e2b874;
+  --color-primary-foreground: #220710;
+  --color-sidebar: #1b060c;
+  --color-sidebar-hover: #2b0b15;
+  --color-sidebar-border: #471524;
+  --color-sidebar-text: #fdf6ee;
+  --color-sidebar-accent: #e2b874;
+  --color-background: #14090c;
+  --color-surface: #211015;
+  --color-surface-secondary: #2d171e;
+  --color-text-primary: #faf3eb;
+  --color-text-secondary: #c4aeb3;
+  --color-border: #44242d;
+  --color-accent: #4a1525;
+  --color-accent-text: #f3d8a4;
+  --color-success: #4ade80;
+  --color-success-bg: rgba(74, 222, 128, 0.16);
+  --color-success-text: #86efac;
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(251, 191, 36, 0.16);
+  --color-warning-text: #fde68a;
+  --color-danger: #fb7185;
+  --color-danger-bg: rgba(251, 113, 133, 0.16);
+  --color-danger-text: #fda4af;
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-text-secondary);
+    opacity: 0.72;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif-display);
+}
+
+/* Semantic theme utility classes */
+.bg-theme-bg { background-color: var(--color-background); }
+.bg-theme-surface { background-color: var(--color-surface); }
+.bg-theme-surface-2 { background-color: var(--color-surface-secondary); }
+.bg-theme-primary { background-color: var(--color-primary); color: var(--color-primary-foreground); }
+.bg-theme-primary:hover { background-color: var(--color-primary-hover); }
+.bg-theme-sidebar { background-color: var(--color-sidebar); color: var(--color-sidebar-text); }
+.bg-theme-accent { background-color: var(--color-accent); color: var(--color-accent-text); }
+
+.text-theme-primary { color: var(--color-text-primary); }
+.text-theme-secondary { color: var(--color-text-secondary); }
+.text-theme-brand { color: var(--color-primary); }
+.text-theme-accent { color: var(--color-accent-text); }
+
+.border-theme { border-color: var(--color-border); }
+
+.theme-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  transition: background-color 220ms ease, border-color 220ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-enter {
+  animation: fadeSlideUp 0.24s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
